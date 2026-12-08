@@ -72,3 +72,8 @@ alias up-all="echo '########## APT ##########';sudo apt update && sudo apt full-
 # =========================================================
 alias zed="flatpak run dev.zed.Zed"
 alias agy-ide="/home/besser/Apps/Antigravity/Antigravity\ IDE/antigravity-ide"
+
+# =========================================================
+# Solidcraft CLI
+# =========================================================
+#alias solidcraft-cli="flatpak run --command=solidcraft-cli io.tangencylabs.solidcraft"

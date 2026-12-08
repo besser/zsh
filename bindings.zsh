@@ -30,4 +30,7 @@ zvm_after_init() {
   # Up/Down -> history search by substring (^[[A/^[[B are up/down arrow escape codes)
   bindkey '^[[A' history-substring-search-up
   bindkey '^[[B' history-substring-search-down
+
+  # Alt+Enter (or Shift+Enter remapped in the terminal to ESC+CR) -> insert newline without executing
+  bindkey '^[^M' self-insert-unmeta
 }

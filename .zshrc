@@ -96,7 +96,6 @@ fi
 # =========================================================
 # Modular Config Files
 # =========================================================
-
 # fzf configuration
 source "$ZDOTDIR/fzf.zsh"
 
@@ -115,7 +114,6 @@ source "$ZDOTDIR/prompt.zsh"
 # =========================================================
 # Node / NVM
 # =========================================================
-
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && source "$NVM_DIR/nvm.sh"
 [ -s "$NVM_DIR/bash_completion" ] && source "$NVM_DIR/bash_completion"
@@ -123,6 +121,10 @@ export NVM_DIR="$HOME/.nvm"
 # =========================================================
 # Python / UV
 # =========================================================
-
 . "$HOME/.local/share/../bin/env"
+
+# ======================================================================================
+# Desliga a suspensao de processos por Ctrl+Z (evita suspender o Claude Code sem querer)
+# ======================================================================================
+[[ -t 0 ]] && stty susp undef
 
